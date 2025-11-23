@@ -1,3 +1,18 @@
+Тестовое задание для HyperPC
+
+Реализовано 2 страницы - страница с сеткой товаров и страница товара
+Т.к. api оказалось недоступно из России, был написан и запущен proxy-сервер, через который идут все запросы, включая картинки.
+
+Для запуска проекта:
+
+- npm i
+- npm run dev
+- Открыть [http://localhost:3000](http://localhost:3000)
+
+Для запуска storybook:
+
+- npm run storybook
+
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
